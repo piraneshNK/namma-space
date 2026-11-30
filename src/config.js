@@ -5,7 +5,6 @@
 const q = new URLSearchParams(window.location.search);
 
 export default {
-  // Optional credit shown on the start screen. Set to null to hide.
   credit: null,
 
   // Model file. Put yours at /public/room.glb. Override with  ?model=room-4k.glb

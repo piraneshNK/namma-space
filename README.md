@@ -74,6 +74,4 @@ you may be able to stand in the gap. Adding a `collision…` mesh (see above) fi
 
 `npm test` runs headless checks: collision (closed room + pillar, random sprinting, slow frames) and POI/navigation (walkability grid, A* detour around the pillar, reachability of every tag, search indexing).
 
-## Credit
 
-Model credit is configurable in `src/config.js` via the `credit` field (set to `null` to hide).

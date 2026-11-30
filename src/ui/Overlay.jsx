@@ -6,7 +6,6 @@ export default function Overlay({
   world, playing, paused, route, routeStatus, routeRemaining, arrived, poiCount, onStart,
 }) {
   const { progress } = useProgress();
-  const credit = config.credit;
 
   if (!world) {
     return (
@@ -63,11 +62,6 @@ export default function Overlay({
         Room {world.size.x.toFixed(1)} × {world.size.z.toFixed(1)} × {world.size.y.toFixed(1)} m
         {world.scale !== 1 ? ` · scaled ×${world.scale.toFixed(2)}` : ''}
       </p>
-      {credit && (
-        <p className="tiny dim">
-          “{credit.title}” by <a href={credit.url} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>{credit.author}</a>, {credit.license}
-        </p>
-      )}
     </div>
   );
 }
